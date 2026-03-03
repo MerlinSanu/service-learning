@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mango Wood Art | Glitters & Glow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="kerala-page">
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="kerala-hero">
+  <div class="hero-content">
+    <h1>DECOR ITEMS</h1>
+    <p>Colorful. Playful. Artisan Crafted.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="container kerala-intro">
+  <p>
+    Discover our collection of hand-painted mango wood decor items that bring
+    playful charm to any space. These vibrant pieces — including miniature
+    rickshaws, figurines, and other handcrafted toys — are created by village
+    artisans using sustainable mango wood offcuts.
+  </p>
+
+  <p>
+    Each item is carefully painted with bright colors and traditional motifs,
+    transforming simple wood into eye-catching decorative accents that appeal to
+    collectors, gift buyers, and lovers of folk art.
+  </p>
+
+  <p>
+    By choosing these decor pieces, you support artisans who keep age-old
+    techniques alive while contributing to eco-friendly craftsmanship and
+    cultural preservation.
+  </p>
+</section>
+
+<!-- WOOD PANELS 
+<section class="kerala-section">
+  <div class="kerala-grid">
+    <img src="assets/mango1.jpg" alt="Mango Wood Panel">
+    <div>
+      <h2>Carved Wall Panels</h2>
+      <p>
+        Intricately carved mango wood panels inspired by traditional motifs
+        and architectural patterns. Perfect for enhancing interior spaces
+        with warmth and artistic charm.
+      </p>
+    </div>
+  </div>
+</section>-->
+
+<!-- HOME DECOR -->
+<section class="kerala-section">
+  <div class="kerala-grid reverse mango-grid">
+    <img src="assets/mw5.jpeg" alt="Mango Wood Decor" class="mango-image">
+    <div>
+      <h2>Colorful Wooden Decor</h2>
+      <p>
+        Our featured pieces include cheerful painted toys and decorative trinkets
+        carved from mango wood. Each one is hand-painted with folk patterns and
+        bright hues that highlight the craftsmanship and joyful spirit of rural
+        artisans.
+      </p>
+
+      <p>
+        Featured highlights:
+      </p>
+
+      <ul>
+        <li><strong>Vibrant painting:</strong> Artisans use non-toxic paints to create
+        striking color combinations that make each item stand out.</li>
+        <li><strong>Upcycled materials:</strong> Mango wood offcuts are repurposed
+        into charming miniatures, reducing waste and promoting sustainability.</li>
+        <li><strong>Hand-assembled details:</strong> Wheels, seats, and other small
+        parts are carefully glued and fitted by hand for durability.</li>
+        <li><strong>Perfect for gifting:</strong> Ideal as quirky gifts, shelf
+        decorations, or collectibles with a cultural touch.</li>
+      </ul>
+
+      <p>
+        Care instructions: dust gently with a soft cloth; avoid water to preserve the
+        painted finish. Keep away from direct sunlight to prevent fading.
+      </p>
+
+      <p>
+        Browse the gallery below to see the full range of colorful decor items
+        crafted from mango wood.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!--FURNITURE STYLE 
+<section class="kerala-section">
+  <div class="kerala-grid">
+    <img src="assets/mango3.jpg" alt="Mango Wood Craft">
+    <div>
+      <h2>Artistic Craft Pieces</h2>
+      <p>
+        Small sculptural and artistic pieces carved from mango wood,
+        highlighting fine detailing and expert craftsmanship.
+      </p>
+    </div>
+  </div>
+</section>-->
+
+<!-- GALLERY -->
+<section class="products">
+  <div class="container">
+    <h2 style="text-align:center; color: var(--primary); font-size:40px;">
+      Gallery Collections
+    </h2>
+
+    <div class="product-grid custom-dark-grid">
+
+      <div class="product-card dark-card image-card" onclick="openGallery('mango')">
+        <img src="assets/mw1.jpeg" alt="">
+        <div class="overlay">
+          <h3>Decor Items Gallery</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="galleryModal" class="modal">
+  <div class="modal-content slider-modal">
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+    <img id="sliderImage" class="slider-image" src="" alt="">
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pichwai Work | Glitters & Glow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="kerala-page">
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="kerala-hero">
+  <div class="hero-content">
+    <h1>PICHWAI WORK</h1>
+    <p>Sacred Backdrops. Devotional Art. Royal Detailing.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="container kerala-intro">
+  <p>
+    Pichwai is a traditional devotional art form that originated over 400 years ago 
+    in Nathdwara, Rajasthan. These intricate paintings were created as backdrops 
+    for the idol of Shrinathji, a form of Lord Krishna, in temple sanctums.
+  </p>
+
+  <p>
+    Rich in symbolism and ornate detailing, Pichwai paintings depict scenes of 
+    Krishna’s life, lotus ponds, sacred cows, temple rituals, and seasonal festivals. 
+    The compositions are known for their elaborate borders, lush landscapes, 
+    and divine central figures adorned with jewels and textiles.
+  </p>
+
+  <p>
+    Crafted using natural pigments, fine brushes, and layered techniques, 
+    Pichwai work is both spiritual and regal — preserving Rajasthan’s artistic 
+    heritage through timeless devotion and craftsmanship.
+  </p>
+</section>
+
+<!-- MAIN ART SECTION -->
+<section class="kerala-section">
+  <div class="kerala-grid pot-section">
+    <img src="assets/pi3.jpeg" alt="Pichwai Painting">
+    <div>
+      <h2>Traditional Pichwai Paintings</h2>
+      <p>
+        These paintings traditionally serve as temple backdrops and feature 
+        Shrinathji surrounded by gopis, cows, lotuses, and ornate floral borders. 
+        Each piece reflects divine storytelling blended with intricate Rajasthani aesthetics.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY COLLECTION -->
+<section class="pattachitra-section container">
+  <h2 class="handwriting-subtitle" style="text-align:center; color: var(--primary);">
+    Gallery Collections
+  </h2>
+
+  <div class="category-grid">
+
+    <div class="image-card" onclick="openGallery('pichwai')">
+      <img src="assets/pi1.jpeg" alt="Pichwai Art">
+      <div class="overlay">
+        <h3>Pichwai Paintings</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL GALLERY -->
+<div id="galleryModal" class="modal">
+  <div class="slider-modal">
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+    <img id="sliderImage" class="slider-image" src="" alt="">
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

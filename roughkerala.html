@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kerala Handicrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<section class="container" style="padding:80px 0; text-align:center;">
+
+  <h1 class="handwriting-title">KERALA HANDICRAFTS</h1>
+
+  <p style="max-width:800px; margin:0 auto; font-size:18px; color:var(--muted); line-height:1.6;">
+    Kerala handicrafts reflect the state’s rich cultural heritage and
+    traditional craftsmanship. From coir and coconut shell art to
+    wooden carvings and mural paintings, these creations are known for
+    intricate detailing, eco-friendly materials, and timeless elegance.
+  </p>
+
+  <h2 class="handwriting-subtitle" style="margin-top:60px;">Our Products</h2>
+
+  <div class="category-grid">
+
+  <div class="category-card image-card" onclick="openGallery('coir')">
+    <img src="./assets/coir1.png" alt="Coir Products">
+    <div class="overlay">
+      <h3>Coir Products</h3>
+    </div>
+  </div>
+
+  <div class="category-card image-card" onclick="openGallery('wood')">
+    <img src="./assets/wood1.jpg" alt="Wood Carvings">
+    <div class="overlay">
+      <h3>Wood Carvings</h3>
+    </div>
+  </div>
+
+  <div class="category-card image-card" onclick="openGallery('mural')">
+    <img src="./assets/mural1.jpg" alt="Mural Paintings">
+    <div class="overlay">
+      <h3>Mural Paintings</h3>
+    </div>
+  </div>
+
+</div>
+
+
+</section>
+
+
+<!-- IMAGE SLIDER MODAL -->
+<div id="galleryModal" class="modal">
+  <div class="modal-content slider-modal">
+
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+    <img id="sliderImage" class="slider-image" src="" alt="">
+
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

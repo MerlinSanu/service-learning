@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Glitters & Glow — Handcrafted Artisan Portfolio</title>
+  <meta name="description" content="Glitters & Glow — Premium handcrafted products, artisan origin stories, handmade jewelry & decor, and authentic craft stories." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" />
+</head>
+
+<body class="kerala-page">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+
+      <a class="brand" href="index.html">
+  <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+  <!--<span class="brand-text">Glitters & Glow</span>-->
+       </a>
+
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <!--<li><a href="product-detail.html">Products</a></li>-->
+          <li><a href="crafts.html">Artisans</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO (kerala style) ================= -->
+  <section id="home" class="kerala-hero">
+    <div class="hero-content">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <h1>Crafted with Passion. Designed to Shine.</h1>
+          <p class="lead">Premium handcrafted creations by our talented artisans — ethically made, beautifully finished, and ready to brighten any occasion.</p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="crafts.html">Our Crafts</a>
+            <a class="btn outline" href="https://wa.me/919886785468?text=Hi%20please%20share%20your%20product%20portfolio" target="_blank">Chat on WhatsApp</a>
+          </div>
+
+          <ul class="trust-points">
+            <li><strong>Handmade</strong> — Traditional techniques</li>
+            <li><strong>Sustainable</strong> — Eco-friendly materials</li>
+            <li><strong>Fair Pay</strong> — Supporting local artisans</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <img class="float" src="https://tse3.mm.bing.net/th/id/OIP.-p_TVmZ5C_qdxlcEXqXMhAHaEJ?pid=Api&P=0&h=180" alt="Handcrafted artisan product showcase">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BRAND STORY ================= -->
+  <section id="story" class="brand-story">
+    <div class="container story-grid">
+
+      <div class="story-media">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.5NcQQsmNMGo4Yb_ZEdLRGQHaEK?pid=Api&P=0&h=180" alt="Artisan working with handcrafted tools">
+      </div>
+
+      <div class="story-copy">
+        <h2>Our Story</h2>
+        <p>
+          Glitters & Glow began as a small artisan collective blending traditional craft with modern design. Every piece carries the legacy of its maker.
+        </p>
+        <p class="muted">
+          From sustainable materials to fair wages, our mission is to empower artisans while offering elegant, meaningful creations.
+        </p>
+
+        
+      </div>
+
+    </div>
+  </section>
+
+  
+  
+  <!-- ================= FEEDBACK PREVIEW ================= -->
+  <section id="feedback" class="feedback">
+    <div class="container">
+
+      <div class="section-head">
+        <h3>Customer Feedback</h3>
+        <p class="muted">Read recent reviews from our customers.</p>
+      </div>
+
+      <div class="feedback-grid" id="feedback-container">
+        <!-- Dynamic feedback from Google Sheets will load here -->
+      </div>
+
+      <div class="center">
+        <a class="btn outline" href="feedback.html">Leave Feedback</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-start;">
+        <img src="assets/logo.png" alt="Glitters & Glow" class="logo logo--small inline-logo">
+        <p class="muted">Handcrafted with care. Supporting artisan communities since 2024.</p>
+      </div>
+
+      
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p class="contact-line">Email: hello@glittersandglow.example</p>
+        <p class="contact-line">Phone: +91 98867 85468</p>
+        <a class="btn small" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20browse%20your%20portfolio" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year"></span> Glitters & Glow. All rights reserved.</small>
+    </div>
+
+  </footer>
+
+  <!-- ================= WHATSAPP FLOAT BUTTON ================= -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const mainNav = document.getElementById('main-nav');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', !expanded);
+      mainNav.classList.toggle('open');
+    });
+
+    /* ================= GOOGLE SHEETS FEEDBACK FETCH ================= */
+    const FEEDBACK_URL = ""; // <-- ADD YOUR SCRIPT URL LIKE: "URL?read=true"
+
+    async function loadFeedback() {
+      if (!FEEDBACK_URL) return;
+
+      try {
+        const res = await fetch(FEEDBACK_URL);
+        const data = await res.json();
+
+        const container = document.getElementById("feedback-container");
+        container.innerHTML = "";
+
+        data.forEach(item => {
+          const card = document.createElement("blockquote");
+          card.className = "review";
+          card.innerHTML = `
+            <p>“${item.comment}”</p>
+            <footer>— ${item.name} <span class="rating">${item.rating}</span></footer>
+          `;
+          container.appendChild(card);
+        });
+
+      } catch (err) {
+        console.error("Failed to load feedback:", err);
+      }
+    }
+
+    loadFeedback();
+  </script>
+
+  <script>
+    // Page load + scroll reveal animations
+    document.addEventListener('DOMContentLoaded', () => {
+      // trigger small entry class
+      setTimeout(() => document.body.classList.add('is-loaded'), 80);
+
+      // elements we want to reveal
+      const selectors = '.product-card, .artisan-card, .story-media, .brand-story, .products, .artisans, .feedback, .section-head, .hero-copy, .hero-media, .review, .trust-points li';
+      const items = document.querySelectorAll(selectors);
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.16 });
+
+      items.forEach((el, i) => {
+        el.classList.add('reveal');
+        el.style.transitionDelay = (i * 60) + 'ms';
+        observer.observe(el);
+      });
+
+      // nav links initial reveal
+      document.querySelectorAll('.main-nav a').forEach((a, i) => {
+        a.classList.add('reveal');
+        a.style.transitionDelay = (i * 70 + 180) + 'ms';
+        requestAnimationFrame(() => a.classList.add('revealed'));
+      });
+    });
+  </script>
+
+</body>
+</html>

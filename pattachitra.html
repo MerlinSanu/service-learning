@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pattachitra | Glitters & Glow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="kerala-page"> <!-- reuse dark luxury theme -->
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="kerala-hero">
+  <div class="hero-content">
+    <h1>PATTACHITRA</h1>
+    <p>Mythology. Color. Timeless Craftsmanship.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="container kerala-intro">
+  <p>
+    Pattachitra is a traditional cloth-based painting art form from Odisha.
+    Known for intricate borders, mythological storytelling, and the use of
+    natural pigments, this art reflects deep cultural heritage and temple traditions.
+  </p>
+
+  <p>
+    Every piece carries vibrant colors, symbolic motifs, and fine detailing
+    created using centuries-old techniques passed down through generations.
+  </p>
+
+  <p>
+    These artworks are not just decorative — they are expressions of devotion,
+    history, and India’s rich storytelling tradition.
+  </p>
+</section>
+
+<!-- SCROLL SECTION -->
+<section class="kerala-section">
+  <div class="kerala-grid pot-section">
+    
+    <div class="pot-image">
+      <img src="assets/pp1.jpg" alt="Painted Pot">
+    </div>
+
+    <div>
+      <h2>Painted Pots & Containers</h2>
+      <p>
+        Traditional Pattachitra art beautifully transforms everyday pots
+        and containers into vibrant storytelling pieces, decorated with
+        divine figures, floral borders, and intricate geometric patterns.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- coconut ART SECTION -->
+<section class="kerala-section">
+  <div class="kerala-grid reverse pot-section">
+    
+    <div class="pot-image">
+      <img src="assets/pc1.jpg" alt="Coconut Art & Idols">
+    </div>
+
+    <div>
+      <h2>Coconut Art & Idols</h2>
+      <p>
+        Intricately hand-painted coconut shells and mini idols reflect
+        traditional Pattachitra storytelling. These pieces blend sculpture,
+        mythology, and vibrant natural pigments into collectible art forms.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BAGS SECTION -->
+<section class="kerala-section">
+  <div class="kerala-grid  pot-section">
+    <img src="assets/pa3.jpg" alt="Decor & Other Arts">
+    <div>
+      <h2>Decor & Other Arts</h2>
+      <p>
+        Beyond traditional canvases, Pattachitra finds expression in a wide range of
+  decorative and lifestyle pieces. From hand-painted home accents to functional
+  art objects, each creation carries intricate motifs, mythological symbolism,
+  and vibrant natural pigments. These contemporary adaptations preserve the
+  soul of the ancient craft while seamlessly blending into modern interiors,
+  making tradition a living part of everyday spaces.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY COLLECTION -->
+<section class="pattachitra-section container">
+  <h2 class="handwriting-subtitle" style="text-align:center; color: var(--primary);">
+    Gallery Collections
+  </h2>
+
+  <div class="category-grid">
+
+    <div class="image-card" onclick="openGallery('pots')">
+      <img src="assets/pp1.jpg" alt="Painted Pots">
+      <div class="overlay">
+        <h3>Painted Pots & Containers</h3>
+      </div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('coconut')">
+      <img src="assets/pc1.jpg" alt="Coconut Art">
+      <div class="overlay">
+        <h3>Coconut Art & Idols</h3>
+      </div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('decor')">
+      <img src="assets/pa2.jpg" alt="Decor">
+      <div class="overlay">
+        <h3>Decor & Other Arts</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="galleryModal" class="modal">
+  <div class="slider-modal">
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+    <img id="sliderImage" class="slider-image" src="" alt="">
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

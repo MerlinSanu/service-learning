@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chennapattana Toys | Glitters & Glow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="kerala-page">
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="kerala-hero">
+  <div class="hero-content">
+    <h1>CHENNAPATTANA TOYS</h1>
+    <p>Bright, Hand-Painted Wooden Toys from Chennapattana</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="container kerala-intro">
+  <p>
+    Chennapattana toys are a colourful folk tradition of hand-painted wooden
+    toys and puzzles made by skilled artisans. Known for bold primary hues,
+    playful forms, and durable joinery, these pieces make cheerful décor and
+    collectible keepsakes.
+  </p>
+
+  <p>
+    Crafted from sustainably sourced wood and finished with non-toxic paints,
+    our collection includes pull-toys, miniature vehicles, animal puzzles and
+    activity toys that combine bright design with tactile play value.
+  </p>
+
+  <p>
+    Ideal as gifts or shelf accents, Chennapattana toys celebrate traditional
+    motifs and support artisan livelihoods. Keep out of reach of very young
+    children and follow care instructions to preserve the painted finish.
+  </p>
+</section>
+
+<!-- FEATURE -->
+<section class="kerala-section">
+  <div class="kerala-grid pot-section">
+    <img src="assets/ct11.jpeg" alt="Chennapattana toy" style="max-width:420px; width:100%;">
+    <div>
+      <h2>Hand-Painted Wooden Playthings</h2>
+      <p>
+        Each Chennapattana piece is hand-cut, sanded and painted with lively
+        motifs and durable finishes. Small metal details and simple moving parts
+        are hand-assembled to create toys that are built to last.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="pattachitra-section container">
+  <h2 class="handwriting-subtitle" style="text-align:center; color: var(--primary);">Gallery Collections</h2>
+
+  <div class="category-grid">
+    <div class="image-card" onclick="openGallery('chennapattana')">
+      <img src="assets/ct1.jpeg" alt="Chennapattana Toys">
+      <div class="overlay">
+        <h3>Chennapattana Toys</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL GALLERY -->
+<div id="galleryModal" class="modal">
+  <div class="slider-modal">
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+    <img id="sliderImage" class="slider-image" src="" alt="">
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Feedback — Glitters & Glow</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="kerala-page">
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+          <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+  <!-- HERO -->
+  <section class="kerala-hero">
+    <div class="hero-content">
+      <h1>FEEDBACK</h1>
+      <p>Share your experience supporting our artisan community.</p>
+    </div>
+  </section>
+
+  <!-- ================= FEEDBACK FORM ================= -->
+  <section class="feedback-page container kerala-intro" style="max-width: 700px;">
+
+      <h2 class="center section-title-gold">Share Your Feedback</h2>
+      <p class="muted center">Your reviews help us support our artisan community better.</p>
+
+      <form id="feedbackForm" class="feedback-form">
+
+        <div class="form-row">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Jane Doe" required>
+        </div>
+
+        <div class="form-row">
+          <label>Your Rating</label>
+          <div class="star-rating" role="radiogroup" aria-label="Rating">
+            <input type="radio" id="star5" name="rating" value="5" required>
+            <label for="star5" title="5 stars">★</label>
+
+            <input type="radio" id="star4" name="rating" value="4">
+            <label for="star4" title="4 stars">★</label>
+
+            <input type="radio" id="star3" name="rating" value="3">
+            <label for="star3" title="3 stars">★</label>
+
+            <input type="radio" id="star2" name="rating" value="2">
+            <label for="star2" title="2 stars">★</label>
+
+            <input type="radio" id="star1" name="rating" value="1">
+            <label for="star1" title="1 star">★</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label>Your Feedback</label>
+          <textarea name="comment" rows="5" placeholder="Tell us what you liked or how we can improve" required></textarea>
+        </div>
+
+        <div class="form-row" style="align-items:center;">
+          <button class="btn primary" type="submit">Submit Feedback</button>
+        </div>
+
+      </form>
+
+      <div id="message" class="center" style="margin-top: 20px;"></div>
+
+    </div>
+  </section>
+
+  <!-- RECENT FEEDBACK (dark themed to match brand) -->
+  <section class="kerala-section dark-area">
+    <div class="container" style="max-width:900px;">
+      <hr style="border-color: rgba(192,159,89,0.12)">
+      <h3 class="center section-title-gold">Recent Feedback</h3>
+      <div id="feedback-list" class="feedback-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-start;">
+        <img src="assets/logo.png" alt="Glitters & Glow" class="logo logo--small inline-logo">
+        <p class="muted">Handcrafted with care. Supporting artisan communities since 2024.</p>
+      </div>
+
+      
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p class="contact-line">Email: hello@glittersandglow.example</p>
+        <p class="contact-line">Phone: +91 98867 85468</p>
+        <a class="btn small" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20browse%20your%20portfolio" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year"></span> Glitters & Glow. All rights reserved.</small>
+    </div>
+
+  </footer>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script>
+    const SCRIPT_URL = "/api/feedback"; // local API endpoint
+
+    // Submit feedback
+    document.getElementById("feedbackForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(e.target);
+      const ratingValue = formData.get('rating');
+      
+      // Convert rating number to stars display
+      const starMap = { '5': '⭐️⭐️⭐️⭐️⭐️', '4': '⭐️⭐️⭐️⭐️', '3': '⭐️⭐️⭐️', '2': '⭐️⭐️', '1': '⭐️' };
+      
+      const payload = {
+        name: (formData.get('name') || '').trim(),
+        rating: starMap[ratingValue] || ratingValue,
+        comment: (formData.get('comment') || '').trim()
+      };
+
+      const messageBox = document.getElementById("message");
+
+      // Basic validation before sending
+      if (!payload.name) { messageBox.textContent = 'Please enter your name.'; return; }
+      if (!payload.rating || !ratingValue) { messageBox.textContent = 'Please select a rating (click a star).'; return; }
+      if (!payload.comment) { messageBox.textContent = 'Please write your feedback.'; return; }
+
+      messageBox.textContent = "Submitting... Please wait.";
+
+      try {
+        const res = await fetch(SCRIPT_URL, { method: "POST", headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          messageBox.textContent = err.error ? `Error: ${err.error}` : 'Error submitting feedback. Try again later.';
+          return;
+        }
+
+        messageBox.textContent = "Thank you! Your feedback was submitted.";
+        e.target.reset();
+        // small delay to ensure backend wrote file
+        setTimeout(loadFeedback, 250);
+
+      } catch (err) {
+        messageBox.textContent = "Network error. Try again later.";
+        console.error('Submit failed', err);
+      }
+    });
+
+    // Fetch and display feedback from backend
+    async function loadFeedback() {
+      try {
+        const res = await fetch(SCRIPT_URL);
+        const data = await res.json();
+
+        const list = document.getElementById("feedback-list");
+        list.innerHTML = "";
+
+        data.forEach(item => {
+          const block = document.createElement("blockquote");
+          block.className = "review";
+          block.innerHTML = `
+            <p>“${item.comment}”</p>
+            <footer>— ${item.name} <span class="rating">${item.rating}</span></footer>
+          `;
+          list.appendChild(block);
+        });
+
+      } catch (err) {
+        console.log("Failed to load feedback", err);
+      }
+    }
+
+    loadFeedback();
+  </script>
+
+</body>
+</html>

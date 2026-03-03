@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rajawadi Jewellery | Glitters & Glow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="kerala-page">
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="kerala-hero">
+  <div class="hero-content">
+    <h1>RAJAWADI JEWELLERY</h1>
+    <p>Royal Heritage. Timeless Elegance. Regal Craftsmanship.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="container kerala-intro">
+  <p>
+    Rajawadi jewellery reflects the magnificence of Rajasthan’s royal courts.
+    Inspired by Mughal and Rajput traditions, these handcrafted ornaments
+    showcase intricate detailing, gemstone artistry, and antique finishes.
+  </p>
+  <p>
+    From bridal statement pieces to elegant festive wear, each creation
+    preserves heritage craftsmanship while blending beautifully with modern style.
+  </p>
+</section>
+
+<!-- NECKLACES -->
+<section class="kerala-section">
+  <div class="kerala-grid">
+    <img src="assets/rjn2.jpeg" alt="Rajawadi Necklace">
+    <div>
+      <h2>Necklaces</h2>
+      <p>
+        Ornate Rajawadi necklaces feature kundan settings, temple motifs,
+        and intricate metalwork that echo royal grandeur.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EARRINGS -->
+<section class="kerala-section">
+  <div class="kerala-grid reverse">
+    <img src="assets/rje2.jpeg" alt="Rajawadi Earrings">
+    <div>
+      <h2>Earrings</h2>
+      <p>
+        Traditional jhumkas and chandbalis crafted with pearls and gemstones
+        add elegance and heritage charm to any ensemble.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SETS -->
+<section class="kerala-section">
+  <div class="kerala-grid">
+    <img src="assets/rjs7.jpeg" alt="Necklace and Earring Sets">
+    <div>
+      <h2>Necklace & Earring Sets</h2>
+      <p>
+        Coordinated bridal sets blend symmetry and richness, offering a
+        complete royal look for ceremonial occasions.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- BANGLES -->
+<section class="kerala-section">
+  <div class="kerala-grid reverse">
+    <img src="assets/rjb5.jpeg" alt="Rajawadi Bangles">
+    <div>
+      <h2>Bangles</h2>
+      <p>
+        Meenakari and antique-finish bangles inspired by palace traditions
+        add timeless sophistication.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- WAIST PIECES -->
+<section class="kerala-section">
+  <div class="kerala-grid">
+    <img src="assets/rjw1.jpeg" alt="Rajawadi Waist Piece">
+    <div>
+      <h2>Waist Pieces</h2>
+      <p>
+        Traditional kamarbandh designs with intricate embellishments
+        enhance bridal silhouettes with regal elegance.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ANKLETS -->
+<section class="kerala-section">
+  <div class="kerala-grid reverse">
+    <img src="assets/rja1.jpeg" alt="Rajawadi Anklets">
+    <div>
+      <h2>Anklets</h2>
+      <p>
+        Delicate anklets crafted in silver and antique tones bring
+        heritage beauty to every step.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SEPARATE GALLERY -->
+<section class="pattachitra-section container">
+  <h2 class="handwriting-subtitle" style="text-align:center; color: var(--primary);">
+    Gallery Collections
+  </h2>
+
+  <div class="category-grid">
+
+    <div class="image-card" onclick="openGallery('necklaces')">
+      <img src="assets/rjn1.jpeg" alt="">
+      <div class="overlay"><h3>Necklaces</h3></div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('earrings')">
+      <img src="assets/rje1.jpeg" alt="">
+      <div class="overlay"><h3>Earrings</h3></div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('sets')">
+      <img src="assets/rjs1.jpeg" alt="">
+      <div class="overlay"><h3>Necklace & Earring Sets</h3></div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('bangles')">
+      <img src="assets/rjb1.jpeg" alt="">
+      <div class="overlay"><h3>Bangles</h3></div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('waist')">
+      <img src="assets/rjw1.jpeg" alt="">
+      <div class="overlay"><h3>Waist Pieces</h3></div>
+    </div>
+
+    <div class="image-card" onclick="openGallery('anklets')">
+      <img src="assets/rja1.jpeg" alt="">
+      <div class="overlay"><h3>Anklets</h3></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="galleryModal" class="modal">
+  <div class="slider-modal">
+    <span class="close-btn" onclick="closeGallery()">&times;</span>
+    <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+    <img id="sliderImage" class="slider-image" src="" alt="">
+    <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>

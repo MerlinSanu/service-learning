@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meera Devi — Artisan Profile | Glitters & Glow</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .profile-hero{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:start;padding:40px 0}
+    .profile-photo{width:220px;height:220px;object-fit:cover;border-radius:14px}
+    .bio{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.03)}
+    .timeline{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+    .timeline-item{padding:12px;border-left:3px solid var(--primary);border-radius:8px;background:#fff}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+    @media(max-width:800px){
+      .profile-hero{grid-template-columns:1fr}
+      .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+          <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="profile-hero">
+
+    <!-- FIXED IMAGE PATH -->
+    <img src="./assets/images/artisan-1.jpg" alt="Meera Devi" class="profile-photo">
+
+    <div>
+      <div class="bio">
+        <h1>Meera Devi</h1>
+        <p class="muted">Filigree Specialist — Rajasthan</p>
+        <p>Meera has practiced filigree for 25+ years. She specializes in miniature floral motifs and mentors apprentices in her village.</p>
+
+        <div style="margin-top:10px">
+          <a class="btn small" href="mailto:meera@example.com">Contact artisan</a>
+          <a class="btn outline small" href="https://wa.me/919886785468?text=Hello%20Meera" target="_blank">Message on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item"><strong>2000</strong> — Learned filigree from family.</div>
+        <div class="timeline-item"><strong>2010</strong> — Began selling at regional markets.</div>
+        <div class="timeline-item"><strong>2022</strong> — Joined Glitters & Glow collective.</div>
+      </div>
+
+      <h3 style="margin-top:18px">Gallery</h3>
+      <div class="gallery-grid">
+        <img src="./assets/images/artisan-work-1.jpg" alt="work 1">
+        <img src="./assets/images/artisan-work-2.jpg" alt="work 2">
+        <img src="./assets/images/artisan-work-3.jpg" alt="work 3">
+      </div>
+    </div>
+
+  </section>
+
+  <section style="margin-top:16px">
+    <h3>Products by Meera</h3>
+
+    <div class="product-grid" style="margin-top:12px">
+      <article class="product-card">
+        <img src="./assets/images/product-1.jpg" alt="">
+        <div class="product-body">
+          <h4>Brass Filigree Necklace</h4>
+          <p class="price">₹1,499</p>
+          <div class="card-ctas">
+            <a class="btn small" href="product.html">View</a>
+            <a class="btn outline small" href="https://wa.me/919886785468?text=Interested%20in%20Brass%20Filigree%20Necklace" target="_blank">Enquire</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" style="margin-top:40px;padding-bottom:60px">
+  <div class="container footer-grid">
+    <p class="muted">© <span id="year2"></span> Glitters & Glow</p>
+  </div>
+</footer>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+<script>
+  document.getElementById("year2").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

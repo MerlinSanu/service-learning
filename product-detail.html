@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — Glitters & Glow</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .product-hero{padding:40px 0; display:grid; grid-template-columns: 540px 1fr; gap:32px; align-items:start}
+    .gallery{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    .product-meta{background:#fff; border-radius:12px; padding:20px; box-shadow:0 6px 20px rgba(0,0,0,0.04)}
+    .price-large{font-size:28px; color:var(--primary); font-weight:700}
+    .specs{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap}
+    .spec{background:var(--accent); padding:8px 10px; border-radius:8px; font-size:14px}
+    .tabs{display:flex; gap:12px; margin-top:22px; border-bottom:1px solid rgba(0,0,0,0.06)}
+    .tabs button{background:none;border:0;padding:12px 6px;cursor:pointer;font-weight:600}
+    .tab-content{padding:18px 0}
+    .reviews-list{display:flex;flex-direction:column;gap:12px}
+    @media(max-width:800px){ .product-hero{grid-template-columns:1fr; } }
+  </style>
+</head>
+
+<body>
+<header class="site-header">
+  <div class="container nav-container">
+
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Glitters & Glow Logo" class="logo">
+      <!--<span class="brand-text">Glitters & Glow</span>-->
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!--<li><a href="product-detail.html">Products</a></li>-->
+        <li><a href="crafts.html">Artisans</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+          <li><a class="cta" href="https://wa.me/919886785468?text=Hi%20I%20want%20to%20contact%20you" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ========================================================= -->
+<!-- ============= PRODUCT 1 — Brass Filigree Necklace ======== -->
+<!-- ========================================================= -->
+<section class="product-hero" id="p1">
+  <div class="gallery">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.O845p8c14YUZZZYVkWY3awHaHa?pid=Api&P=0&h=180.jpg">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.fzvyrV8wDH1PscvLmqC8PQHaJ4?pid=Api&P=0&h=180.jpg">
+  </div>
+
+  <aside class="product-meta">
+    <h1>Brass Filigree Necklace</h1>
+    <div class="price-large">₹1,499</div>
+    <p class="muted">Hand-etched brass filigree with antique finish.</p>
+
+    <div class="specs">
+      <div class="spec">Material: Brass</div>
+      <div class="spec">Finish: Antique</div>
+      <div class="spec">Chain: 18 inches</div>
+      <div class="spec">Lead: 3–5 days</div>
+    </div>
+
+    <a class="btn primary" target="_blank"
+      href="https://wa.me/919886785468?text=I'm%20interested%20in%20Brass%20Filigree%20Necklace">
+      Enquire on WhatsApp
+    </a>
+
+    <div class="rating-summary">
+      <div id="avg-rating-p1">—</div> <span class="muted">(<span id="rating-count-p1">0</span> reviews)</span>
+    </div>
+  </aside>
+</section>
+
+<div class="tabs">
+  <button data-tab="desc-p1">Description</button>
+  <button data-tab="origin-p1">Origin</button>
+  <button data-tab="reviews-p1">Reviews</button>
+</div>
+
+<section class="tab-content" id="desc-p1">
+  <p>Crafted by artisan Meera Devi using traditional filigree motifs...</p>
+</section>
+
+<section class="tab-content" id="origin-p1" style="display:none">
+  <p>Meera Devi — Rajasthan. Specialist in filigree technique...</p>
+</section>
+
+<section class="tab-content" id="reviews-p1" style="display:none">
+  <h3>Customer Reviews</h3>
+  <div class="reviews-list" id="reviews-root-p1"></div>
+</section>
+
+<!-- ========================================================= -->
+<!-- ============= PRODUCT 2 — Handwoven Silk Bracelet ======== -->
+<!-- ========================================================= -->
+<section class="product-hero" id="p2">
+  <div class="gallery">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.bzXURTs9-5ZI2-DfiCPOcgAAAA?pid=Api&P=0&h=180.jpg">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.WPaRbhtP3QPmK6SKmQHpOAHaHa?pid=Api&P=0&h=180.jpg">
+  </div>
+
+  <aside class="product-meta">
+    <h1>Handwoven Silk Bracelet</h1>
+    <div class="price-large">₹899</div>
+    <p class="muted">Eco-dyed silk threads hand-woven by Gujarat artisans.</p>
+
+    <div class="specs">
+      <div class="spec">Material: Silk</div>
+      <div class="spec">Eco-dyes</div>
+      <div class="spec">Adjustable</div>
+    </div>
+
+    <a class="btn primary" target="_blank"
+      href="https://wa.me/919886785468?text=I'm%20interested%20in%20the%20Silk%20Bracelet">
+      Enquire on WhatsApp
+    </a>
+
+    <div class="rating-summary">
+      <div id="avg-rating-p2">—</div> <span class="muted">(<span id="rating-count-p2">0</span> reviews)</span>
+    </div>
+  </aside>
+</section>
+
+<div class="tabs">
+  <button data-tab="desc-p2">Description</button>
+  <button data-tab="origin-p2">Origin</button>
+  <button data-tab="reviews-p2">Reviews</button>
+</div>
+
+<section class="tab-content" id="desc-p2">
+  <p>Traditional weaving on eco-friendly silk threads...</p>
+</section>
+
+<section class="tab-content" id="origin-p2" style="display:none">
+  <p>Created by artisan Arjun Patel from Gujarat...</p>
+</section>
+
+<section class="tab-content" id="reviews-p2" style="display:none">
+  <h3>Customer Reviews</h3>
+  <div class="reviews-list" id="reviews-root-p2"></div>
+</section>
+
+<!-- ========================================================= -->
+<!-- =========== PRODUCT 3 — Decorative Tealight Holder ====== -->
+<!-- ========================================================= -->
+<section class="product-hero" id="p3">
+  <div class="gallery">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.GMbO93vyYEdevv_UJiEAewHaFa?pid=Api&P=0&h=180.jpg">
+  </div>
+
+  <aside class="product-meta">
+    <h1>Decorative Handicrafted bags</h1>
+    <div class="price-large">₹699</div>
+    <p class="muted">Warm glow pattern made using hand-punched metal.</p>
+
+    <div class="specs">
+      <div class="spec">Material: Metal</div>
+      <div class="spec">Hand-punched</div>
+      <div class="spec">Rust-proof</div>
+    </div>
+
+    <a class="btn primary" target="_blank"
+      href="https://wa.me/919886785468?text=I'm%20interested%20in%20the%20Decorative%20Tealight%20Holder">
+      Enquire on WhatsApp
+    </a>
+
+    <div class="rating-summary">
+      <div id="avg-rating-p3">—</div> <span class="muted">(<span id="rating-count-p3">0</span> reviews)</span>
+    </div>
+  </aside>
+</section>
+
+<div class="tabs">
+  <button data-tab="desc-p3">Description</button>
+  <button data-tab="origin-p3">Origin</button>
+  <button data-tab="reviews-p3">Reviews</button>
+</div>
+
+<section class="tab-content" id="desc-p3">
+  <p>Metal sheet punched by hand to create glowing patterns...</p>
+</section>
+
+<section class="tab-content" id="origin-p3" style="display:none">
+  <p>Designed by artisans from Jaipur...</p>
+</section>
+
+<section class="tab-content" id="reviews-p3" style="display:none">
+  <h3>Customer Reviews</h3>
+  <div class="reviews-list" id="reviews-root-p3"></div>
+</section>
+
+<!-- ========================================================= -->
+<!-- =========== PRODUCT 4 — Wooden Jewelry Box ============== -->
+<!-- ========================================================= -->
+<section class="product-hero" id="p4">
+  <div class="gallery">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.qHosuFcphK9fYQbNnSrxxgHaG9?pid=Api&P=0&h=180.jpg">
+  </div>
+
+  <aside class="product-meta">
+    <h1>Handcrafted Wooden Jewelry Box</h1>
+    <div class="price-large">₹1,999</div>
+    <p class="muted">Wood-carved box with floral patterns and velvet lining.</p>
+
+    <div class="specs">
+      <div class="spec">Material: Sheesham Wood</div>
+      <div class="spec">Velvet interior</div>
+      <div class="spec">Hand-carved</div>
+    </div>
+
+    <a class="btn primary" target="_blank"
+       href="https://wa.me/919886785468?text=I'm%20interested%20in%20the%20Wooden%20Jewelry%20Box">
+      Enquire on WhatsApp
+    </a>
+
+    <div class="rating-summary">
+      <div id="avg-rating-p4">—</div> <span class="muted">(<span id="rating-count-p4">0</span> reviews)</span>
+    </div>
+  </aside>
+</section>
+
+<div class="tabs">
+  <button data-tab="desc-p4">Description</button>
+  <button data-tab="origin-p4">Origin</button>
+  <button data-tab="reviews-p4">Reviews</button>
+</div>
+
+<section class="tab-content" id="desc-p4">
+  <p>Made from sheesham wood, carved by master craftspeople...</p>
+</section>
+
+<section class="tab-content" id="origin-p4" style="display:none">
+  <p>Hand-carved by artisans of Saharanpur...</p>
+</section>
+
+<section class="tab-content" id="reviews-p4" style="display:none">
+  <h3>Customer Reviews</h3>
+  <div class="reviews-list" id="reviews-root-p4"></div>
+</section>
+
+</main>
+
+
+<!-- ================== JAVASCRIPT ================== -->
+<script>
+  /* Tabs handler */
+  document.querySelectorAll("[data-tab]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.tab;
+
+      document.querySelectorAll(".tab-content").forEach(t => t.style.display = "none");
+      document.getElementById(id).style.display = "block";
+    });
+  });
+
+  /* Google Sheets Review Loader — Replace these */
+  const SHEET_ID = "REPLACE_WITH_SHEET_ID";
+  const SHEET_NAME = "reviews";
+
+  const PRODUCT_SLUGS = {
+    p1: "brass-filigree-necklace",
+    p2: "silk-bracelet",
+    p3: "tealight-holder",
+    p4: "wooden-jewelry-box"
+  };
+
+  function loadReviews() {
+    const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${SHEET_NAME}`;
+
+    fetch(url)
+      .then(res => res.text())
+      .then(text => {
+        const json = JSON.parse(text.substring(text.indexOf("{"), text.lastIndexOf("}") + 1));
+
+        const cols = json.table.cols.map(c => c.label);
+        const rows = json.table.rows.map(r => r.c.map(c => c ? c.v : ""));
+
+        const reviews = rows.map(r => {
+          const o = {};
+          cols.forEach((c, i) => o[c] = r[i]);
+          return o;
+        });
+
+        Object.entries(PRODUCT_SLUGS).forEach(([pid, slug]) => {
+          const filtered = reviews.filter(r => r.product_slug === slug);
+          renderReviews(pid, filtered);
+        });
+      });
+  }
+
+  function renderReviews(pid, list) {
+    const root = document.getElementById(`reviews-root-${pid}`);
+    const avgBox = document.getElementById(`avg-rating-${pid}`);
+    const countBox = document.getElementById(`rating-count-${pid}`);
+
+    if (!list.length) {
+      root.innerHTML = "<div class='muted'>No reviews yet.</div>";
+      avgBox.textContent = "—";
+      countBox.textContent = "0";
+      return;
+    }
+
+    let sum = 0;
+
+    root.innerHTML = list.map(r => {
+      const stars = "★".repeat(r.rating) + "☆".repeat(5 - r.rating);
+      sum += Number(r.rating);
+      return `
+        <blockquote class="review">
+          <p>${r.message}</p>
+          <footer>— ${r.name} <span class="rating">${stars}</span></footer>
+        </blockquote>`;
+    }).join("");
+
+    const avg = (sum / list.length).toFixed(1);
+    avgBox.textContent = `${avg} ★`;
+    countBox.textContent = list.length;
+  }
+
+  loadReviews();
+</script>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a class="whatsapp-float float float--slow" href="https://wa.me/919886785468?text=Hi%20I%20would%20like%20to%20see%20your%20portfolio" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>
